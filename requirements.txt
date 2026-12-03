@@ -1,0 +1,7 @@
+streamlit>=1.40
+dill
+numpy
+pandas
+scikit-learn
+SpeechRecognition
+gTTS
